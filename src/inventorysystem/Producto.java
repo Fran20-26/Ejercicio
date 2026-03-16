@@ -15,4 +15,8 @@ public class Producto {
         int Stock = stock;
         return Stock;
     }
+    public int eliminarProducto (int stock) {
+        int Stock = stock -1;
+        return Stock;
+    }
 }
