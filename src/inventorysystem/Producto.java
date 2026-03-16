@@ -5,7 +5,7 @@
 package inventorysystem;
 
 /**
- *
+ *w
  * @author dam
  */
 public class Producto {
