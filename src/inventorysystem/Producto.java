@@ -11,4 +11,8 @@ package inventorysystem;
 public class Producto {
     String nombre;
     float precio;
+    public int confirmarStock (int stock) {
+        int Stock = stock;
+        return Stock;
+    }
 }
